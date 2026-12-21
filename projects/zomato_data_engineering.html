@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato AI Data Engineering Pipeline | Mohan</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Project Specific CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <ul class="nav-links">
+            <li><a href="../index.html#hero"><i class="fas fa-home"></i> <span>Home</span></a></li>
+            <li><a href="../index.html#projects" class="active"><i class="fas fa-laptop-code"></i><span>Projects</span></a></li>
+            <li><a href="../index.html#contact"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+        </ul>
+
+        <div class="social-links-mini">
+            <a href="https://github.com/Mohan24th" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/adapa-mohan-33796a281/" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </nav>
+
+    <main class="content">
+
+        <!-- HERO -->
+        <section class="project-hero">
+            <h1>Zomato AI Data Engineering Pipeline</h1>
+
+            <p class="project-tagline">
+                An end-to-end data engineering pipeline that transforms large-scale
+                food delivery data into analytics-ready datasets using Amazon S3,
+                Snowflake, dbt, and Apache Airflow, with an AI layer for review
+                enrichment, Retrieval-Augmented Generation (RAG), and
+                natural-language SQL querying.
+            </p>
+
+            <div class="project-links">
+                <a href="https://github.com/Mohan24th/Zomato-Pipeline" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-github"></i> Source Code
+                </a>
+            </div>
+        </section>
+
+        <!-- USE CASE -->
+        <section class="project-section">
+            <h2><i class="fas fa-bullseye"></i> Use Case & Problem Solved</h2>
+
+            <div class="project-content">
+                <p>
+                    Food delivery platforms like Zomato generate large volumes of
+                    data through restaurant listings, customer orders, transactions,
+                    and customer reviews. However, raw data alone cannot provide
+                    meaningful business insights without proper processing,
+                    transformation, and analysis.
+                </p>
+
+                <br>
+
+                <p>
+                    This project demonstrates how a modern data engineering
+                    architecture can ingest, store, transform, and orchestrate
+                    food delivery data to create reliable, analytics-ready
+                    datasets. It also integrates AI capabilities to extract
+                    insights from customer reviews and allows users to interact
+                    with the data using natural-language queries.
+                </p>
+
+                <br>
+
+                <h3>Key Features:</h3>
+
+                <ul style="list-style-position: inside; margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Data ingestion and storage using Amazon S3</li>
+                    <li>Cloud data warehousing with Snowflake</li>
+                    <li>Data transformation and modelling using dbt</li>
+                    <li>Workflow orchestration and scheduling using Apache Airflow</li>
+                    <li>AI-powered customer review enrichment</li>
+                    <li>Retrieval-Augmented Generation (RAG) for review-based insights</li>
+                    <li>Natural-language to SQL querying for data exploration</li>
+                    <li>Analytics-ready datasets for business intelligence</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- DESCRIPTION -->
+        <section class="project-section">
+            <h2><i class="fas fa-info-circle"></i> Project Description</h2>
+
+            <div class="project-content">
+                <p>
+                    The project follows a modern data engineering architecture
+                    where Amazon S3 acts as the data storage layer and Snowflake
+                    serves as the central cloud data warehouse. Raw food delivery
+                    data is ingested and organized before being loaded into
+                    Snowflake for further processing.
+                </p>
+
+                <br>
+
+                <p>
+                    dbt is used to transform raw data into structured,
+                    analytics-ready models. These transformations help organize
+                    the data into meaningful datasets that can support business
+                    analysis and downstream reporting. Apache Airflow coordinates
+                    the pipeline workflows, managing task dependencies and
+                    execution across different stages of the data pipeline.
+                </p>
+
+                <br>
+
+                <p>
+                    Beyond traditional data engineering, the project introduces
+                    an AI layer for customer review enrichment. Customer reviews
+                    are processed to extract meaningful information, making
+                    unstructured text more useful for analysis. A Retrieval-Augmented
+                    Generation (RAG) component enables contextual retrieval from
+                    review data, while natural-language SQL querying allows users
+                    to ask questions about the structured datasets without
+                    manually writing SQL queries.
+                </p>
+
+                <br>
+
+                <p>
+                    The overall system combines data ingestion, cloud storage,
+                    transformation, orchestration, and AI-powered analytics into
+                    a unified workflow, demonstrating how modern data engineering
+                    and AI can work together to generate business value.
+                </p>
+
+                <br>
+
+                <h3>Data Pipeline Workflow:</h3>
+
+                <p>
+                    1. Data Ingestion – Collect and organize food delivery data.<br>
+                    2. Data Storage – Store raw datasets in Amazon S3.<br>
+                    3. Data Warehousing – Load data into Snowflake.<br>
+                    4. Data Transformation – Clean, transform, and model data using dbt.<br>
+                    5. Workflow Orchestration – Coordinate pipeline execution using Apache Airflow.<br>
+                    6. AI Enrichment – Extract meaningful information from customer reviews.<br>
+                    7. Intelligent Retrieval – Use RAG to retrieve relevant review context.<br>
+                    8. Natural Language Analytics – Convert user questions into SQL queries.
+                </p>
+
+                <br>
+
+                <h3>Key Concepts Used:</h3>
+
+                <p>
+                    • Modern data engineering architecture<br>
+                    • Cloud object storage and data warehousing<br>
+                    • ETL/ELT pipeline development<br>
+                    • Data transformation and modelling with dbt<br>
+                    • Workflow orchestration using Apache Airflow<br>
+                    • Structured and unstructured data processing<br>
+                    • AI-powered text enrichment<br>
+                    • Retrieval-Augmented Generation (RAG)<br>
+                    • Natural-language to SQL querying
+                </p>
+            </div>
+        </section>
+
+        <!-- ARCHITECTURE -->
+        <section class="project-section">
+            <h2><i class="fas fa-diagram-project"></i> Pipeline Architecture</h2>
+
+            <div class="project-content">
+                <p>
+                    The architecture separates data ingestion, storage,
+                    transformation, orchestration, and AI-powered analytics
+                    into distinct stages. Each component has a specific
+                    responsibility within the overall pipeline.
+                </p>
+
+                <br>
+
+                <ul style="list-style-position: inside; margin-top: 1rem; color: var(--text-secondary);">
+                    <li><strong>Amazon S3:</strong> Raw data storage layer.</li>
+                    <li><strong>Snowflake:</strong> Centralized cloud data warehouse.</li>
+                    <li><strong>dbt:</strong> Data transformation and modelling layer.</li>
+                    <li><strong>Apache Airflow:</strong> Pipeline orchestration.</li>
+                    <li><strong>AI Layer:</strong> Review enrichment and intelligent querying.</li>
+                    <li><strong>RAG:</strong> Contextual retrieval from customer reviews.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- TECH STACK -->
+        <section class="project-section">
+            <h2><i class="fas fa-layer-group"></i> Tech Stack</h2>
+
+            <div class="tech-stack">
+                <div class="tech-item"><i class="fab fa-aws"></i><span>Amazon S3</span></div>
+                <div class="tech-item"><i class="fas fa-snowflake"></i><span>Snowflake</span></div>
+                <div class="tech-item"><i class="fas fa-database"></i><span>SQL</span></div>
+                <div class="tech-item"><i class="fas fa-code"></i><span>dbt</span></div>
+                <div class="tech-item"><i class="fas fa-wind"></i><span>Apache Airflow</span></div>
+                <div class="tech-item"><i class="fab fa-python"></i><span>Python</span></div>
+                <div class="tech-item"><i class="fas fa-brain"></i><span>Generative AI</span></div>
+                <div class="tech-item"><i class="fas fa-diagram-project"></i><span>RAG</span></div>
+                <div class="tech-item"><i class="fas fa-terminal"></i><span>Natural Language SQL</span></div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Mohan. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
